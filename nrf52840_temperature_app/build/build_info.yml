@@ -1,0 +1,64 @@
+cmake:
+  application:
+    configuration-dir: '/Users/luisamello/zephyrproject/SmartHealth-MAX30102/nrf52840_temperature_app'
+    source-dir: '/Users/luisamello/zephyrproject/SmartHealth-MAX30102/nrf52840_temperature_app'
+  board:
+    name: 'nrf52840dk'
+    path:
+     - '/Users/luisamello/zephyrproject/zephyr/boards/nordic/nrf52840dk'
+    qualifiers: 'nrf52840'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/Users/luisamello/zephyrproject/zephyr/dts/bindings'
+    files:
+     - '/Users/luisamello/zephyrproject/zephyr/boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts'
+     - '/Users/luisamello/zephyrproject/SmartHealth-MAX30102/nrf52840_temperature_app/boards/nrf52840dk_nrf52840.overlay'
+    include-dirs:
+     - '/Users/luisamello/zephyrproject/modules/hal/ambiq/dts'
+     - '/Users/luisamello/zephyrproject/modules/hal/atmel/include'
+     - '/Users/luisamello/zephyrproject/modules/hal/bouffalolab/include'
+     - '/Users/luisamello/zephyrproject/modules/hal/bouffalolab/include/zephyr'
+     - '/Users/luisamello/zephyrproject/modules/hal/gigadevice/include'
+     - '/Users/luisamello/zephyrproject/modules/hal/microchip/include'
+     - '/Users/luisamello/zephyrproject/modules/hal/microchip/dts'
+     - '/Users/luisamello/zephyrproject/modules/hal/nuvoton/dts'
+     - '/Users/luisamello/zephyrproject/modules/hal/nxp/dts'
+     - '/Users/luisamello/zephyrproject/modules/hal/stm32/dts'
+     - '/Users/luisamello/zephyrproject/modules/hal/ti/dts'
+     - '/Users/luisamello/zephyrproject/zephyr/include'
+     - '/Users/luisamello/zephyrproject/zephyr/include/zephyr'
+     - '/Users/luisamello/zephyrproject/zephyr/dts/common'
+     - '/Users/luisamello/zephyrproject/zephyr/dts/vendor'
+     - '/Users/luisamello/zephyrproject/zephyr/dts/rx'
+     - '/Users/luisamello/zephyrproject/zephyr/dts/x86'
+     - '/Users/luisamello/zephyrproject/zephyr/dts/xtensa'
+     - '/Users/luisamello/zephyrproject/zephyr/dts/sparc'
+     - '/Users/luisamello/zephyrproject/zephyr/dts/riscv'
+     - '/Users/luisamello/zephyrproject/zephyr/dts/posix'
+     - '/Users/luisamello/zephyrproject/zephyr/dts/arm64'
+     - '/Users/luisamello/zephyrproject/zephyr/dts/arm'
+     - '/Users/luisamello/zephyrproject/zephyr/dts/arc'
+     - '/Users/luisamello/zephyrproject/zephyr/dts'
+    user-files:
+     - '/Users/luisamello/zephyrproject/SmartHealth-MAX30102/nrf52840_temperature_app/boards/nrf52840dk_nrf52840.overlay'
+  kconfig:
+    files:
+     - '/Users/luisamello/zephyrproject/zephyr/boards/nordic/nrf52840dk/nrf52840dk_nrf52840_defconfig'
+     - '/Users/luisamello/zephyrproject/SmartHealth-MAX30102/nrf52840_temperature_app/prj.conf'
+    user-files:
+     - '/Users/luisamello/zephyrproject/SmartHealth-MAX30102/nrf52840_temperature_app/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/Users/luisamello/Downloads/zephyr-sdk-1.0.1'
+  vendor-specific:
+    nordic:
+      svdfile: '/Users/luisamello/zephyrproject/modules/hal/nordic/nrfx/bsp/stable/mdk/nrf52840.svd'
+  zephyr:
+    version: '4.4.0-rc1'
+    zephyr-base: '/Users/luisamello/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: '/Users/luisamello/zephyrproject/.venv/bin/west build -b nrf52840dk/nrf52840 . --pristine'
+  topdir: '/Users/luisamello/zephyrproject'
+  version: '1.5.0'

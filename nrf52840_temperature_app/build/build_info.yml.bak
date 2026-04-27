@@ -1,0 +1,5 @@
+west:
+  command: /Users/luisamello/zephyrproject/.venv/bin/west build -b nrf52840dk/nrf52840
+    . --pristine
+  topdir: /Users/luisamello/zephyrproject
+  version: 1.5.0
